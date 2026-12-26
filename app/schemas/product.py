@@ -50,3 +50,15 @@ class ProductRead(BaseModel):
     image_url: str | None
     created_at: datetime
     updated_at: datetime
+
+
+class CategoryRead(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: int
+    name: str
+    created_at: datetime
+
+
+class ProductWithCategoryRead(ProductRead):
+    category: CategoryRead

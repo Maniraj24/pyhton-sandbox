@@ -1,0 +1,7 @@
+fastapi
+psycopg[binary]
+pwdlib[argon2]
+PyJWT
+python-multipart
+sqlalchemy
+uvicorn
